@@ -4,8 +4,8 @@
 media:
   - name: uploads
     label: 올린 사진
-    input: public/images/uploads
-    output: /images/uploads
+    input: public/images
+    output: /images
 
 content:
   - name: works
@@ -59,6 +59,7 @@ content:
         type: image
         options:
           media: uploads
+          path: public/images/uploads
       - name: imageAlt
         label: 대표 사진 설명
         description: "사진에 무엇이 보이는지 한 문장으로. 검색과 화면 낭독에 쓰입니다."
@@ -73,6 +74,7 @@ content:
             type: image
             options:
               media: uploads
+              path: public/images/uploads
           - name: alt
             label: 사진 설명
             type: string
@@ -133,6 +135,7 @@ content:
         required: true
         options:
           media: uploads
+          path: public/images/uploads
       - name: alt
         label: 사진 설명
         description: 사진에 무엇이 보이는지 한 문장으로.
