@@ -1,0 +1,25 @@
+{
+  "slug": "synergy",
+  "order": 90,
+  "bookable": true,
+  "title": "詩-NERGY",
+  "titleKo": "시너지",
+  "category": "AI·테크 융복합",
+  "summary": "책장을 벗어난 시, 춤이 되다. 교과서 속 시를 AI로 노래로 만들고 스트릿댄스로 보여 주는 교육형 공연.",
+  "record": [
+    "Poem in the Street",
+    "초·중·고 대상 공연"
+  ],
+  "specs": {
+    "runtime": "문의 시 안내",
+    "cast": "문의 시 안내",
+    "audience": "초·중·고 학교",
+    "tech": "AI로 재해석한 시 음악"
+  },
+  "description": [
+    "교과서에 수록된 시를 AI로 재해석해 노래로 만들고, 이를 바탕으로 스트릿댄스 퍼포먼스를 선보입니다.",
+    "초·중·고 학생을 대상으로 시의 감성과 메시지를 음악과 춤으로 풀어내, 문학과 예술이 만나는 공연 경험을 제공합니다."
+  ],
+  "image": "/images/works/synergy.jpg",
+  "imageAlt": "시 구절이 흐르는 무대에서 춤추는 시너지 공연 장면"
+}

@@ -1,0 +1,51 @@
+# main 브랜치에 올리면 홈페이지를 다시 만들어 GitHub Pages에 배포한다.
+# 하루 네 번 네이버 블로그 새 글을 읽어 NEWS를 갱신한다.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 0,4,8,12 * * *" # 한국 시간 09:17, 13:17, 17:17, 21:17
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: 네이버 블로그 소식 읽기
+        run: node scripts/fetch-news.mjs
+      - name: 홈페이지 만들기
+        # artgee.kr 도메인을 연결하면(public/CNAME 파일이 생기면) 주소 앞부분 없이 만들고,
+        # 그 전에는 임시 주소(계정이름.github.io/저장소이름/)에 맞춰 만든다.
+        run: |
+          if [ -f public/CNAME ]; then export NEXT_PUBLIC_BASE_PATH=""; else export NEXT_PUBLIC_BASE_PATH="/${GITHUB_REPOSITORY#*/}"; fi
+          npm run build
+      - run: touch out/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

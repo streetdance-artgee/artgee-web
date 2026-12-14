@@ -1,0 +1,40 @@
+{
+  "slug": "mirror-ball-man",
+  "order": 30,
+  "bookable": true,
+  "title": "Mirror Ball Man",
+  "titleKo": "미러볼 맨",
+  "category": "오리지널 퍼포먼스",
+  "summary": "연습실 거울에서 시작한 작품. 미러볼 헬멧을 쓴 인물이 소통을 이야기합니다.",
+  "record": [
+    "2025 파워풀 대구 페스티벌",
+    "퍼레이드 스페셜부 금상"
+  ],
+  "specs": {
+    "runtime": "행사 구성에 맞춰 조정",
+    "cast": "문의 시 안내",
+    "audience": "퍼레이드, 야외 축제, 전 연령",
+    "tech": "미러볼 헬멧과 조명 반사 연출"
+  },
+  "description": [
+    "댄서들이 춤출 때 늘 마주하는 거울에서 영감을 얻은 퍼포먼스입니다. 거울을 통해 자신의 내면과 교감하는 미러볼 맨을 통해 타인과의 교감과 소통의 소중함을 표현합니다.",
+    "BBIC All Style Performance 우수상, 2022 파워풀 대구 페스티벌 퍼레이드 은상, 2025 같은 축제 스페셜부 금상을 받았습니다."
+  ],
+  "youtubeId": "5vFebfeea-E",
+  "image": "/images/works/mirror-ball-man.jpg",
+  "gallery": [
+    {
+      "src": "/images/works/mirror-ball-man.jpg",
+      "alt": "미러볼 헬멧을 쓴 댄서들의 무대"
+    },
+    {
+      "src": "/images/works/mirror-ball-pohang.jpg",
+      "alt": "은색 우주복과 미러볼 헬멧 차림으로 2025 포항국제불빛축제 퍼레이드를 기다리는 단원들"
+    },
+    {
+      "src": "/images/bg/performance.jpg",
+      "alt": "숲 앞에 선 미러볼 맨 세 명"
+    }
+  ],
+  "imageAlt": "미러볼 헬멧을 쓴 댄서가 조명을 반사하며 춤추는 미러볼 맨 무대"
+}

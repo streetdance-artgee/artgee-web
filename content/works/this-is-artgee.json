@@ -1,0 +1,41 @@
+{
+  "slug": "this-is-artgee",
+  "order": 40,
+  "bookable": true,
+  "title": "THIS IS ARTGEE",
+  "titleKo": "디스 이즈 아트지",
+  "category": "오리지널 퍼포먼스",
+  "summary": "지자체 축제·학교·기업 행사에 맞춘 관객 참여형 스트릿댄스 쇼케이스.",
+  "record": [
+    "이탈리아·독일·브루나이·오스트리아",
+    "방글라데시·호주 초청 공연"
+  ],
+  "specs": {
+    "runtime": "5~60분, 행사에 맞춰 구성",
+    "cast": "문의 시 안내",
+    "audience": "지자체 축제, 학교, 기업 행사, 해외 초청",
+    "tech": "대표 퍼포먼스를 엮은 갈라 구성과 관객 참여"
+  },
+  "description": [
+    "10여 년간 국내외를 오가며 활동해 온 아트지의 무대를 하나의 공연으로 모은 작품입니다. 틱톡, 딜라이트, 미러맨 등 세계 무대에서 인정받은 시그니처 퍼포먼스를 담은 스트릿댄스 갈라쇼입니다.",
+    "행사 성격과 시간에 맞춰 레퍼토리를 조합하고, 관객이 함께하는 구간을 넣어 현장 분위기를 끌어올립니다."
+  ],
+  "youtubeId": "bI2MBQMyQuE",
+  "image": "/images/works/this-is-artgee.jpg",
+  "gallery": [
+    {
+      "src": "/images/works/this-is-artgee.jpg",
+      "alt": "관객과 함께하는 아트지 갈라쇼 무대"
+    },
+    {
+      "src": "/images/works/this-is-artgee-school.jpg",
+      "alt": "구미제일고등학교 강당에서 열린 스트릿댄스 갈라쇼 This is ARTGEE. 학생들이 무대를 보고 있다"
+    },
+    {
+      "src": "/images/project/school-this-is-artgee.jpg",
+      "alt": "학교 체육관을 가득 채운 학생들 앞에서 공연하는 아트지"
+    }
+  ],
+  "imageAlt": "아트지 댄서들이 관객과 함께하는 디스 이즈 아트지 갈라쇼 무대",
+  "featured": true
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "image": "/images/bg/works.jpg",
+    "alt": "네온 조명 무대에서 단원들에게 둘러싸여 브레이킹을 하는 댄서",
+    "position": "center"
+  },
+  {
+    "image": "/images/gallery/ssireum-1.jpg",
+    "alt": "민화 배경의 무대에서 씨름 장면을 춤으로 풀어내는 댄서들",
+    "position": "center"
+  },
+  {
+    "image": "/images/bg/news.jpg",
+    "alt": "일월오봉도 영상과 병풍 앞에서 탈을 쓴 댄서들이 춤추고 옆에서 국악 연주자들이 연주하는 무대",
+    "position": "center 60%"
+  },
+  {
+    "image": "/images/bg/project.jpg",
+    "alt": "해 질 녘 호숫가 무대에서 여러 팀이 함께 춤추는 장면",
+    "position": "center 70%"
+  },
+  {
+    "image": "/images/gallery/ssireum-2.jpg",
+    "alt": "풍속화 영상 앞에서 흰 한복 차림으로 춤추는 댄서들과 라이브 연주자들",
+    "position": "center 70%"
+  },
+  {
+    "image": "/images/gallery/film-shoot.jpg",
+    "alt": "지붕이 무너진 창고에서 검은 옷을 입은 댄서들을 촬영하는 현장",
+    "position": "center 62%"
+  },
+  {
+    "image": "/images/works/mirror-ball-pohang.jpg",
+    "alt": "은색 우주복과 미러볼 헬멧 차림으로 포항국제불빛축제 퍼레이드를 기다리는 아트지 단원들",
+    "position": "center 55%"
+  },
+  {
+    "image": "/images/gallery/dongseongro-busking.jpg",
+    "alt": "밤의 동성로 거리에서 버스킹 공연을 하는 아트지 댄서들",
+    "position": "center 60%"
+  },
+  {
+    "image": "/images/gallery/funkin-stylez-2018.jpg",
+    "alt": "2018 Snipes Funkin' Stylez 무대에서 한 명을 들어 올린 아트지 단원들. 사진 Dettmers",
+    "position": "center 40%"
+  }
+]

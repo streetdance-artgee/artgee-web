@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 자동으로 만들어지는 파일
+/src/data/generated/
+/public/images/u/
+
+# 가공 전 원본 사진(공개 저장소에 올리지 않는다)
+/photos-original/

@@ -1,0 +1,44 @@
+{
+  "slug": "illusion-dance-show",
+  "order": 10,
+  "bookable": true,
+  "reviews": [
+    {
+      "quote": "“믿기지 않는다(Estoy flipando).” 무대가 끝난 뒤 심사위원 리스토 메히데의 첫마디",
+      "source": "리스토 메히데 (Risto Mejide) · Got Talent España 준결승 4 · Telecinco",
+      "url": "https://www.telecinco.es/gottalent/art-gee-pase-oro_18_2743155004.html"
+    },
+    {
+      "quote": "돈을 내고서라도 볼 무대. 리스토 메히데가 골든부저를 제안하며 든 이유",
+      "source": "리스토 메히데 (Risto Mejide) · ¡HOLA! 2019년 4월 23일 보도",
+      "url": "https://www.hola.com/actualidad/20190423140963/got-talent-semifinal-4-gt/"
+    },
+    {
+      "quote": "마법 같은 연출, 정확히 맞아떨어지는 동작, 재능으로 무대를 채웠다. 심사위원 네 명 만장일치 골든부저",
+      "source": "Telecinco · 2019년 4월 23일",
+      "url": "https://www.telecinco.es/gottalent/art-gee-pase-oro_18_2743155004.html"
+    }
+  ],
+  "title": "Illusion Dance Show",
+  "titleKo": "일루전 댄스 쇼",
+  "category": "오리지널 퍼포먼스",
+  "summary": "흰색과 검정으로 나뉜 의상이 눈을 속입니다. 몸이 늘어나고 뒤집히는 착시 퍼포먼스.",
+  "record": [
+    "2019 Got Talent España",
+    "심사위원 만장일치 골든부저 · 파이널 진출"
+  ],
+  "specs": {
+    "runtime": "행사 구성에 맞춰 조정",
+    "cast": "문의 시 안내",
+    "audience": "축제, 기업 행사, 방송, 전 연령",
+    "tech": "흑백 의상과 조명을 이용한 착시 연출"
+  },
+  "description": [
+    "흰색과 검정색으로 양분된 의상을 활용해, 보는 사람이 자기 눈을 의심하게 되는 착시 현상을 퍼포먼스로 구성한 작품입니다.",
+    "2019년 스페인 갓 탤런트(Got Talent España)에서 심사위원 만장일치 골든부저를 받고 파이널에 진출했습니다."
+  ],
+  "youtubeId": "UphFeKlnIz4",
+  "image": "/images/works/illusion-dance-show.jpg",
+  "imageAlt": "흑백 의상을 입은 아트지 댄서들이 착시 동작을 만드는 일루전 댄스 쇼 무대",
+  "featured": true
+}
