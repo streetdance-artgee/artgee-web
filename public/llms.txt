@@ -30,7 +30,7 @@
 ## 대표 작품
 
 - [툴스앤댄스 (Tools & Dance)](https://artgee.kr/works/tools-and-dance/): 대구 북성로 공구골목 장인의 노동과 스트릿댄스를 결합한 스트릿댄스컬. 2021 초연, 60분(갈라 20분), 6~10명.
-- [스트릿 딕셔너리 (Street Dictionary)](https://artgee.kr/works/street-dictionary/): AI 내레이터와 라이브 댄서가 락킹·팝핑·왁킹·브레이킹·하우스·힙합의 역사를 풀어내는 렉처 퍼포먼스. 50~60분. 학교 찾아가는 공연에 적합.
+- [스트릿 딕셔너리 (Street Dictionary)](https://artgee.kr/works/street-dictionary/): AI 내레이터와 라이브 댄서가 락킹·팝핑·왁킹·비보잉·하우스·힙합의 역사를 풀어내는 렉처 퍼포먼스. 50~60분. 학교 찾아가는 공연에 적합.
 - [Project B.A.T](https://artgee.kr/works/project-bat/): (제작 중인 신작) 북성로 장인의 아날로그 유산과 비전 센서 기반 하이브리드 인터랙션 맵핑을 결합한 모듈형 융복합 퍼포먼스.
 - [철의 리듬 (Rhythm of Iron)](https://artgee.kr/works/rhythm-of-iron/): 북성로 사운드스케이프와 스트릿 댄스쇼. 봉산문화회관 공연작.
 - [THIS IS ARTGEE](https://artgee.kr/works/this-is-artgee/): 지자체 축제·학교·기업 행사에 맞춘 관객 참여형 스트릿댄스 쇼케이스.
