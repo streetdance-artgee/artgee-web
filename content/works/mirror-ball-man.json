@@ -4,14 +4,14 @@
   "bookable": true,
   "title": "Mirror Ball Man",
   "titleKo": "미러볼 맨",
-  "category": "오리지널 퍼포먼스",
+  "category": "이벤트성 공연",
   "summary": "연습실 거울에서 시작한 작품. 미러볼 헬멧을 쓴 인물이 소통을 이야기합니다.",
   "record": [
     "2025 파워풀 대구 페스티벌",
     "퍼레이드 스페셜부 금상"
   ],
   "specs": {
-    "runtime": "행사 구성에 맞춰 조정",
+    "runtime": "4~5분",
     "cast": "문의 시 안내",
     "audience": "퍼레이드, 야외 축제, 전 연령",
     "tech": "미러볼 헬멧과 조명 반사 연출"

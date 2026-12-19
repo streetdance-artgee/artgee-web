@@ -15,7 +15,7 @@ export const stats: Stat[] = [
   { value: String(new Date().getFullYear() - FOUNDED), unit: "년", what: "스트릿댄스 공연·기획 활동", note: `${FOUNDED}년 대구 창단` },
   { value: String(overseasAwards), unit: "건", what: "해외 대회·방송 수상", note: "스페인, 독일, 미국, 중국" },
   { value: String(countries.size), unit: "개국", what: "해외 초청 공연", note: `${overseas.length}개 행사 초청` },
-  { value: String(works.length), unit: "편", what: "공연 레퍼토리", note: inProgress ? `제작 중 ${inProgress}편 포함` : "오리지널, 로컬·다원예술, AI·테크" },
+  { value: String(works.length), unit: "편", what: "공연 레퍼토리", note: inProgress ? `제작 중 ${inProgress}편 포함` : "이벤트성, 극장형, 중편 단독" },
   // TODO: 창단 이후 누적 공연 횟수
   { value: null, unit: "회", what: "누적 공연", note: "창단 이후 국내외 공연" },
   // TODO: 문화예술교육 누적 참여 인원

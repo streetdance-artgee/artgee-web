@@ -1,10 +1,10 @@
 {
   "slug": "synergy",
-  "order": 90,
+  "order": 40,
   "bookable": true,
   "title": "詩-NERGY",
   "titleKo": "시너지",
-  "category": "AI·테크 융복합",
+  "category": "이벤트성 공연",
   "summary": "책장을 벗어난 시, 춤이 되다. 교과서 속 시를 AI로 노래로 만들고 스트릿댄스로 보여 주는 교육형 공연.",
   "record": [
     "Poem in the Street",

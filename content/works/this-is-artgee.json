@@ -1,17 +1,17 @@
 {
   "slug": "this-is-artgee",
-  "order": 40,
+  "order": 50,
   "bookable": true,
   "title": "THIS IS ARTGEE",
   "titleKo": "디스 이즈 아트지",
-  "category": "오리지널 퍼포먼스",
+  "category": "극장형 공연",
   "summary": "지자체 축제·학교·기업 행사에 맞춘 관객 참여형 스트릿댄스 쇼케이스.",
   "record": [
     "이탈리아·독일·브루나이·오스트리아",
     "방글라데시·호주 초청 공연"
   ],
   "specs": {
-    "runtime": "5~60분, 행사에 맞춰 구성",
+    "runtime": "60분 기준, 행사에 맞춰 조정",
     "cast": "문의 시 안내",
     "audience": "지자체 축제, 학교, 기업 행사, 해외 초청",
     "tech": "대표 퍼포먼스를 엮은 갈라 구성과 관객 참여"

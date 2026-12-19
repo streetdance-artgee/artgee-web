@@ -1,6 +1,6 @@
 {
   "slug": "illusion-dance-show",
-  "order": 10,
+  "order": 20,
   "bookable": true,
   "reviews": [
     {
@@ -21,14 +21,14 @@
   ],
   "title": "Illusion Dance Show",
   "titleKo": "일루전 댄스 쇼",
-  "category": "오리지널 퍼포먼스",
+  "category": "이벤트성 공연",
   "summary": "흰색과 검정으로 나뉜 의상이 눈을 속입니다. 몸이 늘어나고 뒤집히는 착시 퍼포먼스.",
   "record": [
     "2019 Got Talent España",
     "심사위원 만장일치 골든부저 · 파이널 진출"
   ],
   "specs": {
-    "runtime": "행사 구성에 맞춰 조정",
+    "runtime": "4~5분",
     "cast": "문의 시 안내",
     "audience": "축제, 기업 행사, 방송, 전 연령",
     "tech": "흑백 의상과 조명을 이용한 착시 연출"

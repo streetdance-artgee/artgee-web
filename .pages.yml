@@ -43,7 +43,7 @@ content:
         type: select
         required: true
         options:
-          values: ["오리지널 퍼포먼스", "로컬·다원예술", "AI·테크 융복합"]
+          values: ["이벤트성 공연", "극장형 공연", "중편 단독 공연"]
       - name: summary
         label: 한 줄 소개
         type: text

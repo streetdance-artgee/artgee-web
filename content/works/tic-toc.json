@@ -1,17 +1,17 @@
 {
   "slug": "tic-toc",
-  "order": 20,
+  "order": 10,
   "bookable": true,
   "title": "Tic Toc",
   "titleKo": "틱톡",
-  "category": "오리지널 퍼포먼스",
+  "category": "이벤트성 공연",
   "summary": "메트로놈 박자 하나에 맞춘 슬랩스틱. 찰리 채플린 영화에서 출발한 댄스마임.",
   "record": [
     "2017 World of Dance",
     "월드 파이널 2위"
   ],
   "specs": {
-    "runtime": "행사 구성에 맞춰 조정",
+    "runtime": "4~5분",
     "cast": "문의 시 안내",
     "audience": "축제, 기업 행사, 전 연령",
     "tech": "메트로놈 박자와 댄스마임"

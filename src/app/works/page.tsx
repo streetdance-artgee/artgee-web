@@ -20,8 +20,8 @@ export default function WorksPage() {
           <div className="label">Repertoire</div>
           <h1>Works</h1>
           <p className="lede">
-            세계 무대에서 검증된 오리지널 퍼포먼스부터 지역의 이야기를 담은 다원예술, AI와 만난 융복합 공연까지.
-            행사 성격과 공간에 맞는 작품을 고를 수 있습니다.
+            행사 시간에 맞춰 조합하는 4~5분 레퍼토리부터 60분 극장 공연까지,
+            분량으로 먼저 고르실 수 있습니다.
           </p>
         </div>
       </section>

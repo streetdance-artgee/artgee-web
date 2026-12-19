@@ -1,10 +1,10 @@
 {
   "slug": "project-bat",
-  "order": 80,
+  "order": 100,
   "status": "제작 중",
   "title": "Project B.A.T",
   "titleKo": "프로젝트 B.A.T",
-  "category": "AI·테크 융복합",
+  "category": "극장형 공연",
   "summary": "북성로 장인의 철과 땀, AI와 스트릿댄스로 타오르다. 센서와 영상이 춤에 반응하는 모듈형 융복합 퍼포먼스. 현재 제작 중입니다.",
   "record": [
     "제작 중인 신작",

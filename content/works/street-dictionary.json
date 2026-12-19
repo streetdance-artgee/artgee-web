@@ -1,10 +1,10 @@
 {
   "slug": "street-dictionary",
-  "order": 70,
+  "order": 60,
   "bookable": true,
   "title": "Street Dictionary",
   "titleKo": "스트릿 딕셔너리",
-  "category": "AI·테크 융복합",
+  "category": "극장형 공연",
   "summary": "춤추지 못하는 AI 내레이터와 라이브 댄서가 스트릿댄스 6대 장르의 숨은 역사를 풀어내는 렉처 퍼포먼스.",
   "record": [
     "학교 찾아가는 공연",

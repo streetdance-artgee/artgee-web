@@ -1,16 +1,16 @@
 {
   "slug": "rhythm-of-iron",
-  "order": 60,
+  "order": 90,
   "title": "Rhythm of Iron",
   "titleKo": "철의 리듬",
-  "category": "로컬·다원예술",
+  "category": "중편 단독 공연",
   "summary": "북성로 사운드스케이프와 스트릿 댄스쇼. 철을 다루는 골목의 소리가 리듬이 됩니다.",
   "record": [
     "2026 봉산공연창작소 Ⅲ 선정작",
     "봉산문화회관 스페이스라온"
   ],
   "specs": {
-    "runtime": "문의 시 안내",
+    "runtime": "30분",
     "cast": "문의 시 안내",
     "audience": "공연장, 문화예술회관",
     "tech": "북성로 현장 소리를 채집한 사운드스케이프"
