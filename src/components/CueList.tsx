@@ -12,7 +12,7 @@ export default function CueList({ items }: { items: Work[] }) {
             {w.status ? <span className="badge">{w.status}</span> : null}
             {w.bookable ? <span className="badge badge-ok">섭외 가능</span> : null}
             <small>
-              {w.titleKo} · {w.category}
+              {w.titleKo} · {w.specs.runtime}
             </small>
           </span>
           <span className="desc">{w.summary}</span>
