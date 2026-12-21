@@ -21,6 +21,16 @@
     "하위문화가 만들어지고 대중문화로 넓어지는 과정을 따라가며, 표현의 자유와 문화 다양성을 자연스럽게 이야기합니다."
   ],
   "image": "/images/works/street-dictionary.jpg",
-  "imageAlt": "무대 영상의 사전 표제어 앞에서 장르별 스텝을 보여 주는 스트릿 딕셔너리 공연 장면",
-  "featured": true
+  "imageAlt": "보라색 조명과 LP판 영상 앞에서 흰 옷을 입고 춤추는 스트릿 딕셔너리 출연진",
+  "featured": true,
+  "gallery": [
+    {
+      "src": "/images/works/street-dictionary-lecture.jpg",
+      "alt": "화면에 'STEP 03 포인트'를 띄우고 락킹 스텝을 설명하는 스트릿 딕셔너리의 렉처 장면"
+    },
+    {
+      "src": "/images/works/street-dictionary-cast.jpg",
+      "alt": "무대 화면에 STREET DICTIONARY 제목이 떠 있고 출연진이 나란히 선 장면"
+    }
+  ]
 }
