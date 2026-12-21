@@ -14,13 +14,12 @@ export const resourceKinds: { kind: ResourceKind; en: string; lede: string }[] =
   { kind: "보도용 사진", en: "Press photos", lede: "보도와 행사 홍보에 쓸 수 있는 사진입니다. 사용할 때 '사진 제공: 아트지'로 표기해 주세요." },
 ];
 
+// 소개서는 Canva 원본을 PDF로 내보낸 뒤 사진을 줄여 public/files/ 에 넣는다.
+// 새 판을 올릴 때는 같은 파일 이름으로 덮어쓰고 아래 쪽수·용량만 고친다.
 const brochures: Resource[] = [
-  // TODO: Canva '아트지소개자료 공연만'을 PDF로 내보내 public/files/artgee-works.pdf 로 저장하고 ready: true
-  { kind: "소개서", title: "아트지 공연 소개서", desc: "대표 작품과 수상 실적, 섭외 안내", file: "/files/artgee-works.pdf", format: "PDF", ready: false },
-  // TODO: Canva '아트지 학교공연 소개자료'를 PDF로 내보내 public/files/artgee-school.pdf 로 저장하고 ready: true
-  { kind: "소개서", title: "학교 공연 소개서", desc: "찾아가는 학교 공연 안내와 교육 효과", file: "/files/artgee-school.pdf", format: "PDF", ready: false },
-  // TODO: Canva '아트지소개자료'를 PDF로 내보내 public/files/artgee-profile.pdf 로 저장하고 ready: true
-  { kind: "소개서", title: "단체 소개서", desc: "연혁, 사업 영역, 기획·교육 실적", file: "/files/artgee-profile.pdf", format: "PDF", ready: false },
+  { kind: "소개서", title: "아트지 공연 소개서", desc: "이벤트성·극장형·중편 단독 공연, 분량과 수상 실적 · 29쪽 6.4MB", file: "/files/artgee-works.pdf", format: "PDF", ready: true },
+  { kind: "소개서", title: "학교 공연 소개서", desc: "학교 공연 4종과 갈라쇼 구성, 공연 시간 · 14쪽 4.2MB", file: "/files/artgee-school.pdf", format: "PDF", ready: true },
+  { kind: "소개서", title: "단체 소개서", desc: "연혁, 사업 영역, 기획·교육 실적 · 49쪽 9.9MB", file: "/files/artgee-profile.pdf", format: "PDF", ready: true },
 ];
 
 // 섭외를 받는 작품마다 기술 조건표 자리를 만든다. public/files/rider-슬러그.pdf 를 넣고 readyRiders 에 슬러그를 적는다.
