@@ -63,6 +63,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .hero .cap:hover { color: var(--color-light); }
   /* 첫 화면 사진은 자르지 않고 전체를 보여 준다. 남는 위아래는 무대처럼 검게 둔다. */
   .hero > .backdrop .ph { background-size: contain; background-position: center !important; }
+  /* 데스크톱에서는 글을 조금 위로 올려 사진 속 사람과 덜 겹치게 한다. */
+  @media (min-width: 821px) { .hero { padding-bottom: clamp(90px, 15vh, 190px); } }
   @media (max-width: 820px) { .hero .cap { text-align: left; } }
   /* 휴대폰: 사진·영상을 자르지 않고 가로로 넓게 전부 보여 주고, 글은 그 아래에 둔다. */
   @media (max-width: 820px) {
