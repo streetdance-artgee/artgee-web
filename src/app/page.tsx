@@ -25,7 +25,7 @@ export default function Home() {
   return (
     <>
       <section className="hero has-backdrop">
-        <Backdrop src="/images/works/illusion-dance-show.jpg" position="center 55%" video={site.heroVideo} />
+        <Backdrop src="/images/works/illusion-dance-show.jpg" position="center 55%" video={site.heroVideo || undefined} />
         <div className="wrap">
           <div className="since">
             <span className="label">Street Dance Performance Group</span>

@@ -33,9 +33,10 @@ export const site = {
   bizNumber: "461-81-00771",
   certification: "고용노동부 인증 사회적기업 (제2022-355호)",
   artisticDirector: "총괄 예술감독 강선구",
-  // 첫 화면 배경 영상. 지금은 기존 윅스 사이트에 올라가 있는 영상 주소를 그대로 쓴다.
-  // TODO: 윅스를 해지하면 이 주소가 사라진다. 그 전에 영상 파일을 public/videos/hero.mp4 로 넣고 "/videos/hero.mp4" 로 바꾼다.
-  heroVideo: "https://video.wixstatic.com/video/d478c2_4c84f233b69f4fb783cf157e9c94f936/720p/mp4/file.mp4",
+  // 첫 화면 배경 영상. 비워 두면 사진만 나온다.
+  // 아트지가 직접 찍은 공연 영상을 쓰려면 파일을 public/videos/hero.mp4 로 넣고 "/videos/hero.mp4" 라고 적는다.
+  // 방송 영상이나 남의 채널에서 받은 영상은 저작권이 아트지에 없으므로 넣지 않는다.
+  heroVideo: "",
   bookingFormUrl:
     "https://docs.google.com/forms/d/1KjnMCooSQCzwjtYW4a6CUwBVdGZzQQis7hZO3iD_bq8/viewform",
   social: {
