@@ -5,6 +5,7 @@ import Photo from "@/components/Photo";
 import { site } from "@/data/site";
 import { awards, history, overseas, values } from "@/data/awards";
 import { members } from "@/data/members";
+import { mediaPerformed, mediaProduced } from "@/data/media";
 import { stats } from "@/data/stats";
 
 export const metadata: Metadata = {
@@ -140,6 +141,44 @@ export default function About() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <div className="label">Film &amp; commercial</div>
+          <h2 className="h2" style={{ marginBottom: 16 }}>영상 제작 및 참여</h2>
+          <div className="prose" style={{ maxWidth: 620, marginBottom: 40 }}>
+            <p>무대 밖에서도 기업 광고와 지자체 홍보영상, 교육영상을 만들고 안무와 출연으로 참여해 왔습니다.</p>
+          </div>
+          <div className="two">
+            <div>
+              <h3 className="h3" style={{ margin: "0 0 24px" }}>기획 · 제작</h3>
+              <ul className="rows">
+                {mediaProduced.map((m) => (
+                  <li key={m.title} style={{ gridTemplateColumns: "1fr" }}>
+                    <span>
+                      {m.title}
+                      <span className="p"> · {m.client}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className="h3" style={{ margin: "0 0 24px" }}>안무 · 출연</h3>
+              <ul className="rows">
+                {mediaPerformed.map((m) => (
+                  <li key={m.title} style={{ gridTemplateColumns: "1fr" }}>
+                    <span>
+                      {m.title}
+                      <span className="p"> · {m.client}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
