@@ -294,7 +294,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .jq-vs .win b { padding: 0 1.6cqw; background: linear-gradient(transparent 58%, var(--color-light) 58%); }
   .jq-vs > div:last-child b { opacity: .5; }
   .jq-vs small { font-family: var(--font-en); font-size: 3.2cqw; letter-spacing: .06em; line-height: 1.2; }
-  .jq-vs b { font-size: 9.4cqw; font-weight: 700; letter-spacing: -.05em; line-height: 1.15; white-space: nowrap; }
+  .jq-vs b { font-family: var(--font-en); font-size: 9.4cqw; font-weight: 400; letter-spacing: .01em; line-height: 1.25; white-space: nowrap; }
   .jq-vs i { align-self: stretch; display: grid; place-items: center; padding: 0 2.4cqw; font-style: normal; font-family: var(--font-en); font-size: 5cqw; background: #0c0c0c; color: #fff; }
   .jq-plan { padding: 24px 0; border-top: 1px solid var(--color-paper-line); }
   .jq-plan p, .jq-steps p { margin-top: 8px; color: var(--color-ink-soft); }

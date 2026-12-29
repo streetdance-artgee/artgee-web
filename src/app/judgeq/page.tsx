@@ -43,15 +43,15 @@ export default function JudgeqPage() {
             <p className="jq-p">결과를 모으느라 음악이 멈추는 시간을 줄입니다. 행사마다 색과 이름을 바꿔 그 행사의 화면으로 보여 줍니다.</p>
           </div>
           <figure>
-            <div className="jq-screen" role="img" aria-label="무대 화면 예시. 결승에서 번개감자가 노란우산을 이긴 모습">
+            <div className="jq-screen" role="img" aria-label="무대 화면 예시. 결승에서 MANGO JACK이 COLD BREW를 이긴 모습">
               <div className="jq-bar" aria-hidden="true"><span>STREET BATTLE</span><span>FINAL</span></div>
               <div className="jq-vs" aria-hidden="true">
-                <div className="win"><small>WINNER</small><b>번개감자</b></div>
+                <div className="win"><small>WINNER</small><b>MANGO JACK</b></div>
                 <i>VS</i>
-                <div><small>&nbsp;</small><b>노란우산</b></div>
+                <div><small>&nbsp;</small><b>COLD BREW</b></div>
               </div>
             </div>
-            <figcaption>관객이 보는 무대 화면 예시 · 이름은 지어낸 것입니다</figcaption>
+            <figcaption>관객이 보는 무대 화면 예시 · 닉네임은 지어낸 것입니다</figcaption>
           </figure>
         </div>
       </section>
