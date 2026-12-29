@@ -8,8 +8,8 @@ import { judgeq } from "@/data/judgeq";
 export const metadata: Metadata = {
   title: "JUDGEQ 댄스 배틀·경연 운영 프로그램 저지큐",
   description:
-    "저지큐(JudgeQ)는 아트지가 만든 댄스 배틀·경연대회 운영 프로그램입니다. 빠른 현장 접수, 쉬운 참가자 공지, 정확한 자동 채점을 한 번에 이어 갑니다. 아트지가 행사 현장에서 직접 운영합니다.",
-  keywords: ["저지큐", "JudgeQ", "댄스배틀 채점 프로그램", "경연대회 심사 프로그램", "댄스대회 운영"],
+    "저지큐(JudgeQ)는 아트지가 만든 댄스 배틀·경연대회 운영 프로그램입니다. 빠른 현장 접수, 쉬운 참가자 공지, 정확한 자동 채점을 한 번에 이어 갑니다. 공공기관 주관 청소년 경연대회용 위촉장, 채점표 서명, 상장 출력도 갖췄습니다. 아트지가 행사 현장에서 직접 운영합니다.",
+  keywords: ["저지큐", "JudgeQ", "댄스배틀 채점 프로그램", "경연대회 심사 프로그램", "댄스대회 운영", "청소년 경연대회 심사", "심사위원 위촉장", "상장 출력"],
   alternates: { canonical: "/judgeq/" },
   openGraph: { title: "JUDGEQ | 아트지 협동조합 (ARTGEE)", url: "/judgeq/" },
 };
@@ -82,6 +82,7 @@ export default function JudgeqPage() {
           </div>
           <ul className="jq-tags" aria-label="주요 기능">
             {judgeq.features.map((f) => <li key={f.id}><a href={`#jq-${f.id}`}>{f.tag}</a></li>)}
+            <li><a href="#jq-contest">청소년 경연대회</a></li>
           </ul>
         </div>
       </section>
@@ -105,7 +106,35 @@ export default function JudgeqPage() {
         </section>
       ))}
 
-      <section className="section">
+      <section className="section jq-feat" id="jq-contest">
+        <div className="wrap">
+          <div className="jq-en" aria-hidden="true">Battle / Contest</div>
+          <h2 className="h2">청소년 경연대회는 따로 준비했습니다</h2>
+          <p className="jq-p">공공기관이 주관하는 청소년 경연대회는 배틀과 절차도, 남겨야 할 서류도 다릅니다. 저지큐는 배틀과 경연대회를 나눠 구성했습니다.</p>
+          <div className="jq-two">
+            <div className="b">
+              <div className="k" aria-hidden="true">Battle</div>
+              <h3 className="h3">스트릿댄스 배틀</h3>
+              <ul className="jq-li">{judgeq.battle.map((x) => <li key={x}>{x}</li>)}</ul>
+            </div>
+            <div className="c">
+              <div className="k" aria-hidden="true">Contest</div>
+              <h3 className="h3">공공기관 주관 청소년 경연대회</h3>
+              <dl>{judgeq.contest.map((x) => <div key={x.t}><dt>{x.t}</dt><dd>{x.d}</dd></div>)}</dl>
+            </div>
+          </div>
+          <figure className="jq-docs">
+            <div role="img" aria-label="경연대회 서류 예시. 심사위원 위촉장, 서명 칸이 있는 채점표, 상장">
+              <div className="doc" aria-hidden="true"><h4>위촉장</h4><p>성명 <b>홍길동</b></p><p>부문 <b>댄스 · 중등부</b></p><small>귀하를 심사위원으로 위촉합니다.</small><strong>○○청소년재단</strong></div>
+              <div className="doc" aria-hidden="true"><h4>채점표</h4><ol><li>1번 팀<b>92</b></li><li>2번 팀<b>88</b></li><li>3번 팀<b>85</b></li></ol><strong className="sign">심사위원 서명<i /></strong></div>
+              <div className="doc" aria-hidden="true"><h4>상장</h4><p><mark>최우수상</mark></p><p>댄스 중등부 <b>1번 팀</b></p><small>위 팀은 우수한 성적을 거두었기에 상장을 수여합니다.</small><strong>○○청소년재단</strong></div>
+            </div>
+            <figcaption>이해를 돕는 예시 그림 · 이름과 점수는 지어낸 것입니다</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section className="section paper">
         <div className="wrap">
           <div className="label">Events</div>
           <h2 className="h2" style={{ marginBottom: 40 }}>이런 행사에 씁니다</h2>
@@ -120,7 +149,7 @@ export default function JudgeqPage() {
         </div>
       </section>
 
-      <section className="section paper">
+      <section className="section">
         <div className="wrap two">
           <div>
             <div className="label">Service</div>
@@ -150,7 +179,7 @@ export default function JudgeqPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section paper">
         <div className="wrap">
           <div className="label">FAQ</div>
           <h2 className="h2" style={{ marginBottom: 32 }}>자주 묻는 질문</h2>
@@ -165,7 +194,7 @@ export default function JudgeqPage() {
         </div>
       </section>
 
-      <section className="section paper" id="jq-contact">
+      <section className="section" id="jq-contact">
         <div className="wrap head" style={{ marginBottom: 0 }}>
           <div>
             <h2 className="h2" style={{ marginTop: 0 }}>다음 행사를 저지큐로 준비해 보세요</h2>
