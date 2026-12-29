@@ -3,7 +3,7 @@ import Link from "next/link";
 import Backdrop from "@/components/Backdrop";
 import Photo from "@/components/Photo";
 import CueList from "@/components/CueList";
-import NewsList, { isExampleNews } from "@/components/NewsList";
+import NewsList from "@/components/NewsList";
 import { site } from "@/data/site";
 import { works } from "@/data/works";
 import stagePhotosData from "@/data/generated/gallery.json";
@@ -167,13 +167,10 @@ export default function Home() {
             <div>
               <div className="label">News</div>
               <h2 className="h2">아트지 소식</h2>
-              {isExampleNews ? (
-                <div className="note">예시 글입니다. 네이버 블로그를 연결하면 블로그 새 글이 이 자리에 자동으로 뜹니다.</div>
-              ) : null}
             </div>
             <Link className="btn" href="/news/">소식 전체 보기</Link>
           </div>
-          <NewsList limit={3} />
+          <NewsList limit={3} showNote />
         </div>
       </section>
 
